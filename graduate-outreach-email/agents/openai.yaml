@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graduate Outreach Email"
+  short_description: "Draft polite graduate advisor outreach emails"
+  default_prompt: "Use $graduate-outreach-email to draft a Markdown outreach email from my CV and a target professor profile."
